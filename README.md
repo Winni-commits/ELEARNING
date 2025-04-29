@@ -1,6 +1,9 @@
-I added this text at 9.04pm!
+This is my first contribution to the elearning repository.
+Author Thomas.
+
+I added this text at 7.04pm!
 
 Awesome!
 
 
-## Made by Denning
+
