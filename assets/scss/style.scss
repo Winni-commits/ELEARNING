@@ -1,0 +1,15 @@
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+  }
+
+  @media (max-width: 768px) {
+    .newsletter {
+      margin-bottom: 4em;
+    }
+
+    #newsletter, #newsletter_btn{
+        margin-top: 1em;
+      }
+  }
