@@ -6,27 +6,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bootstrap demo</title>
     <link href="./assets/scss/bootstrap.css" rel="stylesheet">
+    <link href="./assets/scss/fontawesome.css" rel="stylesheet"
 </head>
 
 <body>
-    <div class="container">
-        <div class="col-8 mx-auto">
-            <div class="justify-content-center">
-                <img src="./assets/images/logo.jpeg">
+    <div class="px-4 py-2 my-2 col-md-6 mx-auto">
+        
+        <div >
+            <div class="h-100 d-flex align-items-center justify-content-center">
+
+                <img src="./assets/images/logo.jpeg" width="100px" height="100px">
+
             </div>
-        </div>
-        <div>Login Page</div>
-        <div>
-            <form>
-                <div>Email <input value="email" /></div>
-                <div>Passowrd <input type="password" value="password" /></div>
-                <div><input type="button" value="submit" />Login</div>
-            </form>
-        </div>
-        <div>
-            <div>Create a new account</div>
-            <div>Forgot Password</div>
-            <div>Contact Us</div>
+            <div class="container">
+                <div class="row">
+                    <div class="text-center">
+                        <h1 class="display-7 fw-medium">Login</h1>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <form>
+                    <div class="mt-3"><label for="fc_email" class="form-label">Email address</label>
+                        <input class="form-control" placeholder="name@organisation.com" id="fc_email" />
+                    </div>
+                    <div class="mt-3"><label for="fc_password" class="form-label">Password</label>
+                        <input class="form-control" placeholder="name@organisation.com" id="fc_password" />
+                    </div>
+                    <div class="mt-5">
+                        <button class="btn btn-primary w-100 text-white" type="button"><i class="fa fa-right-to-bracket pe-2"></i>Login Now</button>
+                    </div>
+                </form>
+            </div>
+            <div>
+                <div class="container">
+                    <div class="row mt-3 text-center">
+                        <div class="col-xl mt-3">
+                            <a href="#">
+                                <i class="fa fa-right-to-bracket pe-2"></i>Create account
+                            </a>
+                        </div>
+                        <div class="col-xl mt-3"><a href="#"><i class="fa fa-key pe-2"></i>Forgot Password</a></div>
+                        <div class="col-xl mt-3"><a href="#"><i class="fa fa-envelope pe-2"></i>Contact Us</a></div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
     <script src="./assets/js/bootstrap.bundle.min.js"></script>
