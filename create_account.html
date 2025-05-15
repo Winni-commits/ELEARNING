@@ -14,48 +14,83 @@
 
     <!--Hero Start-->
     <div class="px-4 py-2 my-2">
-        
+
         <img class="d-block mx-auto mb-2" src="./assets/images/logo.jpeg" alt="" width="100" height="100">
 
         <div class="col-md-6 mx-auto">
-            
+
 
 
             <div>
                 <h2 class="display-6 fw-bold text-center">Coder's Corner</h2>
                 <h3 class="text-body-emphasis text-center">Create Account</h3>
 
-                <form>
-                    <div class="mt-3 mb-3">
-                        <label for="fc_firstname" class="form-label">First Name</label>
-                        <input type="email" class="form-control" id="fc_firstname" placeholder="First Name"
-                            aria-describedby="firstNameHelp">
+                <form action="http://www.google.com">
+                    <div class="row  d-grid gap-2 d-xl-flex">
+                        <div class="col mt-3 mb-3">
+                            <label for="fc_firstname" class="form-label">First Name (*)</label>
+                            <input type="text" class="form-control" id="fc_firstname" placeholder="First Name"
+                                aria-describedby="firstNameHelp" required>
+                        </div>
+                        <div class="col mt-3 mb-3">
+                            <label for="fc_lastname" class="form-label">Last Name (*)</label>
+                            <input type="text" class="form-control" id="fc_lastname" placeholder="Last Name"
+                                aria-describedby="lastNameHelp" required>
+                        </div>
+                    </div>
+                    <div class="row  d-grid gap-2 d-xl-flex">
+                        <div class="col mt-3 mb-3">
+                            <label for="fc_email" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="fc_email" placeholder="name@company.com"
+                                aria-describedby="emailHelp">
+                        </div>
+                        <div class="col mt-3 mb-3">
+                            <label for="fc_country" class="form-label">Country</label>
+
+
+                            <select id="fc_country" class="form-select" aria-label="Default select example">
+                                <option selected>Choose Country</option>
+                                <option value="KE">Kenya</option>
+                                <option value="UG">Uganda</option>
+                                <option value="TZ">Tanzania</option>
+                            </select>
+
+
+                        </div>
+                    </div>
+                    <div class="row d-grid gap-2 d-xl-flex">
+                        <div class="col mt-3 mb-3">
+                            <label for="fc_password" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="fc_password" placeholder="Password"
+                                aria-describedby="passwordHelp">
+                        </div>
+                        <div class="col mt-3 mb-3">
+                            <label for="fc_phone_number" class="form-label">Phone number</label>
+                            <input type="text" class="form-control" id="fc_phone_number" placeholder="Phone Number"
+                                aria-describedby="phoneNumberHelp">
+                        </div>
                     </div>
                     <div class="mt-3 mb-3">
-                        <label for="fc_lastname" class="form-label">Last Name</label>
-                        <input type="email" class="form-control" id="fc_lastname" placeholder="Last Name"
-                            aria-describedby="lastNameHelp">
-                    </div>
-                    <div class="mt-3 mb-3">
-                        <label for="fc_email" class="form-label">Email address</label>
-                        <input type="email" class="form-control" id="fc_email" placeholder="name@company.com"
-                            aria-describedby="emailHelp">
-                    </div>
-                    <div class="mt-3 mb-3">
-                        <label for="fc_comment" class="form-label">Comment</label>
-                        <input type="email" class="form-control" id="fc_comment" placeholder="Comment"
-                            aria-describedby="commentHelp">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                            <label class="form-check-label" for="checkDefault">
+                              Admin account
+                            </label>
+                          </div>
                     </div>
                     <div class="pt-3">
-                        <button class="btn btn-primary w-100 text-white" type="button"> <i class="fa fa-comment pe-2"></i>Talk to us</button>
+                        <button class="btn btn-primary w-100 text-white" type="submit"> <i
+                                class="fa fa-comment pe-2"></i>Create Account</button>
                     </div>
                 </form>
             </div>
             <div class="d-grid gap-2 d-xl-flex px-3 pt-4 justify-content-center">
                 <div class="col pt-3 text-center"><i class="fa fa-user text-primary pe-2"></i><a
                         href="create_account.html">Create Account</a></div>
-                <div class="col pt-3 text-center"><i class="fa fa-lock text-primary pe-2"></i><a href="forgot_password.html">Forgot Password</a></div>
-                <div class="col pt-3 text-center"><i class="fa fa-envelope text-primary pe-2"></i><a href="contact_us.html">Contact Us</a></div>
+                <div class="col pt-3 text-center"><i class="fa fa-lock text-primary pe-2"></i><a
+                        href="forgot_password.html">Forgot Password</a></div>
+                <div class="col pt-3 text-center"><i class="fa fa-envelope text-primary pe-2"></i><a
+                        href="contact_us.html">Contact Us</a></div>
             </div>
         </div>
     </div>
