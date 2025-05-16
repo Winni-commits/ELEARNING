@@ -11,14 +11,30 @@
 </head>
 
 <body>
-
+    <nav class="navbar navbar-expand-lg border-bottom bg-light" aria-label="Ninth navbar example ">
+        <div class="container-xl"> <a class="navbar-brand" href="#"><img src="./assets/images/logo.jpeg" width="50px" height="50px"></a> <button class="navbar-toggler"
+                type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample07XL"
+                aria-controls="navbarsExample07XL" aria-expanded="false" aria-label="Toggle navigation"> <span
+                    class="navbar-toggler-icon"></span> </button>
+            <div class="collapse navbar-collapse" id="navbarsExample07XL">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"> <a class="nav-link active" aria-current="page" href="index.html">Home</a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="create_account.html">Create Account</a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="forgot_password.html">Forgot Password</a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="contact_us.html">Contact Us</a> </li>
+                </ul>
+                <form role="search"> <input class="form-control" type="search" placeholder="Search" aria-label="Search">
+                </form>
+            </div>
+        </div>
+    </nav>
     <!--Hero Start-->
     <div class="px-4 py-2 my-2">
-        
+
         <img class="d-block mx-auto mb-2" src="./assets/images/logo.jpeg" alt="" width="100" height="100">
 
         <div class="col-md-6 mx-auto">
-            
+
 
 
             <div>
@@ -27,12 +43,11 @@
                 <div class="alert alert-danger alert-dismissible fade show" role="alert">
                     <strong>Access Denied!</strong> The username / password combination does not exist.
                     <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-                    </div>
+                </div>
                 <form>
                     <div class="mt-3 mb-3">
                         <label for="exampleInputEmail1" class="form-label">Email address</label>
-                        <input type="email" class="form-control" id="exampleInputEmail1"
-                            aria-describedby="emailHelp">
+                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
                     </div>
                     <div class="mb-3">
                         <label for="exampleInputPassword1" class="form-label">Password</label>
@@ -41,15 +56,18 @@
 
 
                     <div class="pt-3">
-                        <button class="btn btn-primary w-100 text-white" type="button"> <i class="fa fa-right-to-bracket pe-2"></i>Login</button>
+                        <button class="btn btn-primary w-100 text-white" type="button"> <i
+                                class="fa fa-right-to-bracket pe-2"></i>Login</button>
                     </div>
                 </form>
             </div>
             <div class="d-grid gap-2 d-xl-flex px-3 pt-4 justify-content-center">
                 <div class="col pt-3 text-center"><i class="fa fa-user text-primary pe-2"></i><a
                         href="create_account.html">Create Account</a></div>
-                <div class="col pt-3 text-center"><i class="fa fa-lock text-primary pe-2"></i><a href="forgot_password.html">Forgot Password</a></div>
-                <div class="col pt-3 text-center"><i class="fa fa-envelope text-primary pe-2"></i><a href="contact_us.html">Contact Us</a></div>
+                <div class="col pt-3 text-center"><i class="fa fa-lock text-primary pe-2"></i><a
+                        href="forgot_password.html">Forgot Password</a></div>
+                <div class="col pt-3 text-center"><i class="fa fa-envelope text-primary pe-2"></i><a
+                        href="contact_us.html">Contact Us</a></div>
             </div>
         </div>
     </div>
@@ -57,8 +75,8 @@
 
     <!--Footer Start-->
     <footer class="footer border-top bg-white">
-        <div class="d-flex flex-column flex-sm-row justify-content-between pt-3 border-top">
-            <div class="col-xl-6 mx-auto">
+        <div class="container mt-3">
+            <div>
                 <p>© 2025 Company, Inc. All rights reserved.</p>
             </div>
         </div>
