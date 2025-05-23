@@ -1,0 +1,4 @@
+Issues
+
+- Footer is not sticking at the bottom
+- Video preview is not proportional at middle breakpoints
